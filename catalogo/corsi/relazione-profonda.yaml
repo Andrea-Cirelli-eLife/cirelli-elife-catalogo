@@ -3,8 +3,12 @@ id: relazione-profonda
 # «Tripnosi: entra in relazione profonda con l'altro», e il resto del titolo del suo
 # documento del 22 diventa il sottotitolo (prima era «Incontra il suo alleato interiore»,
 # il sottotitolo della prima porta).
-titolo: L'ipnosi nella comunicazione
-sottotitolo: Come e di cosa parlare per coinvolgere l'altro in pochi minuti
+# Cecilia nel gruppo, 9 dicembre 2026: il titolo diventa «Non convincere, coinvolgi», con
+# il sottotitolo «Come superare le resistenze comunicative e costruire relazioni
+# autentiche». L'id resta relazione-profonda, e la landing resta su
+# /eventi/ipnosi-nella-comunicazione per non rompere i link già condivisi.
+titolo: Non convincere, coinvolgi
+sottotitolo: Come superare le resistenze comunicative e costruire relazioni autentiche
 famiglia: workshop-porta
 ordine: 3
 durataGiorni: 1
