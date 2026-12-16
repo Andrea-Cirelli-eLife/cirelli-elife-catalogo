@@ -37,4 +37,5 @@ programma:
       - { ora: "15:30 – 15:45", attivita: "Pausa" }
       - { ora: "15:45 – 17:00", attivita: "Prove di intervento davanti al gruppo", dettaglio: "Esercitazioni pratiche guidate." }
       - { ora: "17:00 – 17:30", attivita: "Sintesi e chiusura", dettaglio: "Riepilogo del percorso, domande e saluti." }
-daConfermare: []
+daConfermare:
+  - Orario
