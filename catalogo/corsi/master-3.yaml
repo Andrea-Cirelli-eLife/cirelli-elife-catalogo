@@ -4,6 +4,10 @@ sottotitolo: Il modello della Tripnosi per il Life Coaching
 famiglia: master
 ordine: 12
 durataGiorni: 4
+# Cecilia, documento «Modifiche di Natale» nel gruppo WhatsApp, 16 dicembre 2026 alle 15:28.
+# «MASTER 3: 1.500 Iva inclusa (Soci: 1.170 euro)».
+prezzo:
+  pieno: 1500
 includeConsulenza: false
 prerequisiti: [master-1, master-2]
 docenti: [andrea-cirelli]

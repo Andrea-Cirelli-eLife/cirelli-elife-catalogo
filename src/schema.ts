@@ -97,6 +97,25 @@ export const Corso = z.object({
   obiettivi: z.array(z.string()).default([]),
   programma: z.array(z.string()).default([]),
   daConfermare: z.array(z.string()).default([]),
+  /** Il corso non si tiene più (Cecilia, 16 dicembre 2026: «Come ottenere il meglio…»
+      eliminato). Resta per le edizioni passate e i loro iscritti; i siti non lo mostrano
+      e non ne pubblicano la pagina. */
+  ritirato: z.boolean().default(false),
+  /**
+   * I testi che su elifelab.it prendono il posto di quelli comuni (Cecilia, 16 dicembre
+   * 2026: «Sul sito di Andrea resta tutto uguale, anche il contenuto delle due porte»).
+   * Il titolo resta comune. `abstract: null` toglie l'abstract su elifelab.it.
+   */
+  elifelab: z
+    .object({
+      sottotitolo: z.string().min(1),
+      durataNota: z.string().min(1),
+      abstract: z.string().min(1).nullable(),
+      descrizione: z.string().min(1),
+      programma: z.array(z.string().min(1)).min(1),
+    })
+    .partial()
+    .optional(),
 });
 
 /** Una voce del programma di una giornata: «10:00 – 13:00», «Aula». */

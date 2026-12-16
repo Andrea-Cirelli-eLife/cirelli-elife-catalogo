@@ -10,6 +10,8 @@ sede: desenzano-del-garda
 formato: residenziale
 posti: 30
 stato: aperta
+# Quota soci dal documento «Modifiche di Natale» di Cecilia, gruppo WhatsApp, 16 dicembre 2026 alle 15:28.
+prezzoSoci: 749
 note: Corso residenziale di quattro giorni.
 daConfermare:
   - Orario

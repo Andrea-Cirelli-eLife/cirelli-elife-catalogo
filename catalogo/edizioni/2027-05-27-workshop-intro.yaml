@@ -1,0 +1,16 @@
+id: 2027-05-27-workshop-intro
+corso: workshop-intro
+# Dal documento «Modifiche di Natale» di Cecilia, gruppo WhatsApp, 16 dicembre 2026 alle 15:28: «Dalle 9.30 alle 17.30. Luogo: sede eLife, via Solferino 55, Brescia». Soci 111 €.
+dal: 2027-05-27
+al: 2027-05-27
+orario:
+  inizio: "09:30"
+  fine: "17:30"
+sede: brescia-elife
+formato: presenza
+posti: 30
+stato: aperta
+prezzoSoci: 111
+# Il 27 maggio 2027 è un giovedì, le altre date dei workshop sono domeniche.
+daConfermare:
+  - Data

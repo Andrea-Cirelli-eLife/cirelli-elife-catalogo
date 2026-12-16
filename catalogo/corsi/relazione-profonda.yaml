@@ -13,9 +13,11 @@ famiglia: workshop-porta
 ordine: 3
 durataGiorni: 1
 durataNota: Una giornata, dalle 9:30 alle 17:30
+# Cecilia, documento «Modifiche di Natale» nel gruppo WhatsApp, 16 dicembre 2026 alle 15:28.
+# «COSTO: 150 euro IVA inclusa (Soci: 111 euro)». Le edizioni del 2026 tengono la loro
+# quota (280 €, early 220 €) nel proprio file.
 prezzo:
-  pieno: 280
-  early: 220
+  pieno: 150
 includeConsulenza: true
 # Cecilia nel gruppo, 3 novembre 2026 alle 11:12, decisa con Andrea: «Nel costo del
 # workshop è inclusa una sessione individuale con il Dott. Andrea Cirelli e/o con un
@@ -114,4 +116,20 @@ programma:
   - Pratiche esperienziali in gruppo e in piccoli gruppi
 daConfermare:
   - Docente
-  - Quota (il listino dice 280 €, il workshop del 24 ottobre costa 150 €)
+# Cecilia, documento «Modifiche di Natale» nel gruppo WhatsApp, 16 dicembre 2026 alle 15:28.
+# Su elifelab.it: sottotitolo del documento, «Seconda porta» tolto dall'abstract, e in
+# programma i punti 2, 6 e 7 del workshop eliminato «Come ottenere il meglio…».
+elifelab:
+  sottotitolo: Come superare le resistenze nella comunicazione interpersonale e costruire relazioni autentiche
+  abstract: >-
+    Ottieni il meglio nella relazione con gli altri. Andare oltre lo scambio di parole
+    per incontrare il mondo emotivo dell'interlocutore.
+  programma:
+    - Le basi del dialogo strategico
+    - Le basi del dialogo analogico
+    - Le fasi per passare da comunicatore neutro a fonte di stimolazione per arrivare poi a essere identificato «simbolo»
+    - Esempi di applicazione nei rapporti affettivi, familiari, educativi, professionali e d'aiuto
+    - Pratiche esperienziali in gruppo e in piccoli gruppi
+    - "Le tre tipologie umane: asta paterna, triangolo materno e cerchio egocentrico. Caratteristiche, predisposizioni e dinamiche emotive"
+    - "Comunicare in modo efficace: adattare la comunicazione alla tipologia dell'interlocutore e superare giudizi, incomprensioni e pregiudizi"
+    - "Gestire i conflitti e creare coinvolgimento: strategie per trasformare le dinamiche conflittuali e creare sintonia, connessione e coinvolgimento nelle relazioni, con esercitazioni pratiche ed esperienziali"

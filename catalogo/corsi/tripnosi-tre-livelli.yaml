@@ -8,8 +8,11 @@ durataNota: 2 + 2 giorni, oppure 4 giorni in formato residenziale
 # Documento di Cecilia del 10 ottobre: tra parentesi accanto al titolo nel «Comprende»
 # del percorso annuale.
 certificazione: Certificazione di Esperto nelle tecniche di ipnosi dinamica ed ericsoniana
+# Cecilia, documento «Modifiche di Natale» nel gruppo WhatsApp, 16 dicembre 2026 alle 15:28.
+# «960 euro Iva inclusa (Soci: 749 euro). Questo corso ha un costo diverso perché viene
+# rilasciato l'attestato di ipnotista.»
 prezzo:
-  pieno: 935
+  pieno: 960
 includeConsulenza: true
 docenti: [andrea-cirelli]
 # Testo: «TESTI FINALI DEI CORSI», 7 ottobre 2026. Sostituisce quello scritto da VEDA.

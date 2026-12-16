@@ -9,9 +9,11 @@ sede: desenzano-del-garda
 formato: residenziale
 posti: 30
 stato: aperta
+# Quota soci dal documento «Modifiche di Natale» di Cecilia, gruppo WhatsApp, 16 dicembre 2026 alle 15:28.
+prezzoSoci: 858
 note: Master residenziale di tre giorni.
 # Calendario accademico del 16 dicembre 2026: «Desenzano del Garda (sede da definire)».
+# Sede dal documento «Modifiche di Natale» di Cecilia, gruppo WhatsApp, 16 dicembre 2026 alle 15:28: «Desenzano del Garda - Corte Arcadia».
 daConfermare:
-  - Sede
   - Orario
   - Posti

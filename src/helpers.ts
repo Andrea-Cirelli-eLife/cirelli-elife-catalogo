@@ -184,3 +184,20 @@ export function formattaPeriodo(dal: string, al: string): string {
 export function giorniA(data: string, oggi: string = oggiISO()): number {
   return Math.round((aData(data).getTime() - aData(oggi).getTime()) / 86_400_000);
 }
+
+/**
+ * Il corso con i testi di elifelab.it al posto di quelli comuni (`corso.elifelab`).
+ * andreacirelli.it usa il corso così com'è.
+ */
+export function testiElifelab<C extends Corso>(corso: C): C {
+  const t = corso.elifelab;
+  if (!t) return corso;
+  return {
+    ...corso,
+    ...(t.sottotitolo !== undefined && { sottotitolo: t.sottotitolo }),
+    ...(t.durataNota !== undefined && { durataNota: t.durataNota }),
+    ...(t.abstract !== undefined && { abstract: t.abstract ?? undefined }),
+    ...(t.descrizione !== undefined && { descrizione: t.descrizione }),
+    ...(t.programma !== undefined && { programma: t.programma }),
+  };
+}

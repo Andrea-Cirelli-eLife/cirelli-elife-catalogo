@@ -1,8 +1,9 @@
-id: 2027-09-18-parlare-in-pubblico
+id: 2027-09-25-parlare-in-pubblico
 corso: parlare-in-pubblico
+# Documento «Modifiche di Natale» di Cecilia, gruppo WhatsApp, 16 dicembre 2026 alle 15:28: «25/26 settembre 2027», non più 18-19.
 # Calendario eLife 2026/2027 (PDF di Cecilia, ottobre 2026).
-dal: 2027-09-18
-al: 2027-09-19
+dal: 2027-09-25
+al: 2027-09-26
 # Calendario accademico del 16 dicembre 2026: 9:30-17:30, da confermare.
 orario:
   inizio: "09:30"
@@ -13,11 +14,13 @@ sede: brescia-elife
 formato: presenza
 posti: 30
 stato: aperta
+# Quota soci dal documento «Modifiche di Natale» di Cecilia, gruppo WhatsApp, 16 dicembre 2026 alle 15:28.
+prezzoSoci: 375
 note: Weekend formativo dell'anno 2026/2027.
 # Programma per giornate: «00-Calendario-accademico-Programma-di-tutti-i-corsi.pdf»,
 # mandato da Cecilia nel gruppo WhatsApp il 16 dicembre 2026 («documento rifatto»).
 programma:
-  - giorno: 2027-09-18
+  - giorno: 2027-09-25
     voci:
       - { ora: "9:30 – 10:00", attivita: "Accoglienza e introduzione", dettaglio: "Presentazione del percorso e degli obiettivi." }
       - { ora: "10:00 – 11:15", attivita: "La tecnica della Tripnosi per la performance", dettaglio: "Come ottenere il massimo da se stessi quando si parla in pubblico." }
@@ -27,7 +30,7 @@ programma:
       - { ora: "14:00 – 15:30", attivita: "Comunicazione emozionale attiva", dettaglio: "Tecnica di comunicazione non verbale induttiva che usa segno e gesto (cinesica e digitale), prossemica (gestione degli spazi comunicativi) e paralinguistica (tratti sopra e sotto segmentali della voce)." }
       - { ora: "15:30 – 15:45", attivita: "Pausa" }
       - { ora: "15:45 – 17:30", attivita: "Esercitazioni su voce e presenza", dettaglio: "Gestire tono, pause e volume della voce; mantenere vivi interesse e attenzione dell'uditorio." }
-  - giorno: 2027-09-19
+  - giorno: 2027-09-26
     voci:
       - { ora: "9:30 – 11:00", attivita: "Comunicazione simbolica", dettaglio: "Codici simbolici Asta (paterno), Triangolo (materno), Cerchio (egocentrico) nella comunicazione verbale e non verbale e nei comportamenti da adottare nei confronti del gruppo." }
       - { ora: "11:00 – 11:15", attivita: "Pausa" }

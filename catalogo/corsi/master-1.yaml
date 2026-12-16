@@ -10,9 +10,11 @@ durataGiorni: 3
 # senza IVA, 750 €, senza sconto, perché il 10% vale solo sui workshop (Cecilia,
 # WhatsApp 19 novembre 2026). Lo calcola elifelab.it. La promo «divulgazione» resta
 # nella scheda.
+# Cecilia, documento «Modifiche di Natale» nel gruppo WhatsApp, 16 dicembre 2026 alle 15:28.
+# «MASTER 1: 1.100 Iva inclusa (Soci: 858 euro)». Il Master di dicembre 2026 tiene la sua
+# quota (750 € + IVA) nel proprio file.
 prezzo:
-  pieno: 750
-  iva: esclusa
+  pieno: 1100
 esponiPrezzo: true
 includeConsulenza: false
 docenti: [andrea-cirelli]

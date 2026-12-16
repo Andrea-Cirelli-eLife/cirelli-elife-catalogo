@@ -16,6 +16,8 @@ sede: brescia-elife
 formato: presenza
 posti: 30
 stato: aperta
+# Quota soci dal documento «Modifiche di Natale» di Cecilia, gruppo WhatsApp, 16 dicembre 2026 alle 15:28.
+prezzoSoci: 375
 note: Primo weekend dell'anno formativo 2026/2027.
 # Programma per giornate: «00-Calendario-accademico-Programma-di-tutti-i-corsi.pdf»,
 # mandato da Cecilia nel gruppo WhatsApp il 16 dicembre 2026 («documento rifatto»).
@@ -41,8 +43,5 @@ programma:
       - { ora: "15:45 – 17:00", attivita: "Esperienze dirette sui partecipanti volontari", dettaglio: "La lettura dei segnali applicata dal vivo, con la partecipazione di volontari." }
       - { ora: "17:00 – 17:30", attivita: "Sintesi e chiusura", dettaglio: "Riepilogo del percorso, comunicazione inconscia ed entanglement, domande e saluti." }
 # Scheda eventi di Cecilia, 13 novembre 2026: «440 + 1 consulenza con collaboratori».
-# La consulenza resta il sì/no `includeConsulenza` del corso: in pagina non compare
-# finché manca il testo approvato (Dario, 16 novembre 2026).
-daConfermare:
-  - "Testo della consulenza inclusa: una, con i collaboratori (scheda del 13 novembre)"
-  - "Early bird temporaneo, se si vuole: importo e scadenza, partendo dal pieno di 440 €"
+# Dal documento «Modifiche di Natale» (16 dicembre 2026) quota e sessione inclusa stanno
+# nel corso: 480 €, sessione individuale del valore di 180 €.

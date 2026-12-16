@@ -19,6 +19,10 @@ posti: 30
 # l'11 ottobre resta fuori dal sito: lo staff lo comunica a voce.
 earlyBirdFino: 2026-11-07
 stato: aperta
+# La quota di quei giorni: dal documento «Modifiche di Natale» di Cecilia il workshop costa 150 €.
+prezzo:
+  pieno: 280
+  early: 220
 # Dal 2 novembre 2026 la landing ha due edizioni (14 e 20 novembre) e un indirizzo
 # senza data, da stampare nel QR; /eventi/14-novembre vi rimanda.
 urlIscrizione: https://www.elifelab.it/eventi/ipnosi-nella-comunicazione
