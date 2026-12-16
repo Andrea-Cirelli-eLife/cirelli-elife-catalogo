@@ -11,5 +11,6 @@ formato: presenza
 posti: 30
 stato: aperta
 prezzoSoci: 111
+# Il 27 maggio 2027 è un giovedì, le altre date dei workshop sono domeniche.
 daConfermare:
-  - "Data: il 27 maggio 2027 è un giovedì, le altre date dei workshop sono domeniche"
+  - Data
