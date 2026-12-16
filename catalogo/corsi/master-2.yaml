@@ -4,8 +4,10 @@ sottotitolo: Il modello della Tripnosi per superare il disagio, potenziarsi e su
 famiglia: master
 ordine: 11
 durataGiorni: 3
+# Cecilia, documento «Modifiche di Natale» nel gruppo WhatsApp, 16 dicembre 2026 alle 15:28.
+# «MASTER 2: 1.100 Iva inclusa (Soci: 858 euro)».
 prezzo:
-  pieno: 750
+  pieno: 1100
 includeConsulenza: false
 prerequisiti: [master-1]
 docenti: [andrea-cirelli]

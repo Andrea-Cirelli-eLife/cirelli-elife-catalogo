@@ -3,9 +3,20 @@ titolo: "Tripnosi: l'arte di parlare in pubblico a tre livelli"
 famiglia: corso
 ordine: 9
 durataGiorni: 2
+# Cecilia, documento «Modifiche di Natale» nel gruppo WhatsApp, 16 dicembre 2026 alle 15:28.
+# «COSTO DEI CORSI: 480 euro Iva inclusa (Soci: 375 euro)»: la quota soci sta nelle
+# edizioni. «Compreso nel costo del corso è prevista una sessione individuale del valore
+# di 180 euro con il dottor Andrea Cirelli e un professionista di eLife coaching.» Senza
+# riga per andreacirelli.it, che resta com'è.
 prezzo:
-  pieno: 440
+  pieno: 480
 includeConsulenza: true
+sessioneInclusa:
+  breve: Inclusa una sessione individuale del valore di 180 €
+  testo: >-
+    Nella quota è compresa una sessione individuale, del valore di 180 €, con il Dott.
+    Andrea Cirelli e un professionista di eLife Coaching.
+  valore: 180
 docenti: [andrea-cirelli]
 # Testo: «TESTI FINALI DEI CORSI», 7 ottobre 2026. Sostituisce quello scritto da VEDA.
 # Titolo: Cecilia, 8 ottobre 2026.

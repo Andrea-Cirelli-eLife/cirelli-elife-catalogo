@@ -18,5 +18,9 @@ posti: 30
 # Cecilia, 2 novembre, «per noi non è importante».
 earlyBirdFino: 2026-11-13
 stato: aperta
+# La quota di quei giorni: dal documento «Modifiche di Natale» di Cecilia il workshop costa 150 €.
+prezzo:
+  pieno: 280
+  early: 220
 urlIscrizione: https://www.elifelab.it/eventi/ipnosi-nella-comunicazione
 note: Dalle 9:30 alle 17:30.

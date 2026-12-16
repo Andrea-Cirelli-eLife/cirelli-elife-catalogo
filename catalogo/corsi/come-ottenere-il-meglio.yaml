@@ -2,6 +2,12 @@ id: come-ottenere-il-meglio
 titolo: Come ottenere il meglio da te stesso, dagli altri e dal mondo
 sottotitolo: Conosci te stesso. Comprendi gli altri. Trasforma le tue relazioni.
 famiglia: workshop-intro
+# Cecilia, documento «Modifiche di Natale» nel gruppo WhatsApp, 16 dicembre 2026 alle 15:28.
+# «I workshop diventano tre, perché quello attuale Come ottenere il meglio da te stesso,
+# dagli altri e dal mondo viene eliminato»: il titolo passa al workshop introduttivo e i
+# punti 2, 6 e 7 del programma a «Non convincere, coinvolgi». Resta per l'edizione del
+# 24 ottobre 2026.
+ritirato: true
 # Dopo i Master: l'ordine conta solo dentro la famiglia, e qui viene dopo il workshop intro.
 ordine: 13
 durataGiorni: 1

@@ -1,0 +1,14 @@
+id: 2027-12-04-master-3
+corso: master-3
+# Documento «Modifiche di Natale» di Cecilia, gruppo WhatsApp, 16 dicembre 2026 alle 15:28: «Master 3: 4/5/6/7 dicembre 2027 - Brescia, sede eLife, via
+# Solferino». Al posto dell'ipotesi di un Master 1 il 4 dicembre.
+dal: 2027-12-04
+al: 2027-12-07
+sede: brescia-elife
+formato: presenza
+posti: 30
+stato: aperta
+prezzoSoci: 1170
+note: Master di quattro giorni.
+daConfermare:
+  - Orario

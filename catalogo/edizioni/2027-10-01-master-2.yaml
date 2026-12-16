@@ -1,0 +1,15 @@
+id: 2027-10-01-master-2
+corso: master-2
+# Documento «Modifiche di Natale» di Cecilia, gruppo WhatsApp, 16 dicembre 2026 alle 15:28: «Master 2: 1/2/3 ottobre 2027 - Brescia, Desenzano del Garda -
+# Corte Arcadia». Messa a Corte Arcadia: la città è da confermare.
+dal: 2027-10-01
+al: 2027-10-03
+sede: desenzano-del-garda
+formato: residenziale
+posti: 30
+stato: aperta
+prezzoSoci: 858
+note: Master residenziale di tre giorni.
+daConfermare:
+  - Sede
+  - Orario

@@ -1,5 +1,9 @@
 id: workshop-intro
-titolo: "Tripnosi: incontra il tuo alleato interiore"
+# Cecilia, documento «Modifiche di Natale» nel gruppo WhatsApp, 16 dicembre 2026 alle 15:28.
+# Il workshop introduttivo prende il titolo di quello eliminato (come-ottenere-il-meglio,
+# ora ritirato); «Tripnosi: incontra il tuo alleato interiore» diventa il sottotitolo
+# della Centratura emotiva su elifelab.it. L'id resta workshop-intro.
+titolo: Come ottenere il meglio da te stesso, dagli altri e dal mondo
 sottotitolo: Inizia il viaggio
 famiglia: workshop-intro
 ordine: 1
@@ -39,3 +43,10 @@ daConfermare:
   - >-
     Rapporto con il pacchetto "Viaggio Interiore Guidato": stesso prodotto o
     pacchetto distinto?
+# Su elifelab.it la descrizione parte da «Sai che esistono tecniche…»: via le prime due
+# righe, cioè l'abstract (documento «Modifiche di Natale», 16 dicembre 2026).
+elifelab:
+  sottotitolo: Dall'armonia interiore alla qualità della vita
+  # Documento «Modifiche di Natale»: «workshop . 1 giornata», dalle 9.30 alle 17.30.
+  durataNota: Una giornata, dalle 9:30 alle 17:30
+  abstract: null
