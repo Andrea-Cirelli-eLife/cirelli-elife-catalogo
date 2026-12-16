@@ -5,13 +5,34 @@ corso: come-ottenere-il-meglio
 # calendario accademico dice «da definire».
 dal: 2027-10-23
 al: 2027-10-23
-sede: brescia
+# Calendario accademico del 16 dicembre 2026: 9:30-17:30, da confermare.
+orario:
+  inizio: "09:30"
+  fine: "17:30"
+# Cecilia, gruppo WhatsApp, 16 dicembre 2026 (calendario accademico): sede eLife, via
+# Solferino 55.
+sede: brescia-elife
 formato: presenza
 posti: 30
 stato: bozza
 note: Workshop d'ingresso all'anno 2027/2028.
+# Programma per giornate: «00-Calendario-accademico-Programma-di-tutti-i-corsi.pdf»,
+# mandato da Cecilia nel gruppo WhatsApp il 16 dicembre 2026 («documento rifatto»).
+programma:
+  - giorno: 2027-10-23
+    voci:
+      - { ora: "9:30 – 10:15", attivita: "Introduzione al DNA emotivo", dettaglio: "Come il nostro DNA emotivo influenza comportamenti, emozioni e relazioni." }
+      - { ora: "10:15 – 11:15", attivita: "Le tre tipologie umane", dettaglio: "Asta paterna, triangolo materno e cerchio egocentrico: caratteristiche, predisposizioni e dinamiche emotive." }
+      - { ora: "11:15 – 11:30", attivita: "Pausa" }
+      - { ora: "11:30 – 12:15", attivita: "Riconosci la tua tipologia", dettaglio: "Esercizi esperienziali per individuare la propria tipologia prevalente e riconoscere automatismi, reazioni e comportamenti ricorrenti." }
+      - { ora: "12:15 – 13:00", attivita: "Dalla consapevolezza al cambiamento", dettaglio: "Comprendere i propri schemi nelle relazioni affettive, personali e professionali e ciò che limita la propria autorealizzazione." }
+      - { ora: "13:00 – 14:00", attivita: "Pausa pranzo" }
+      - { ora: "14:00 – 15:00", attivita: "Riconosci la tipologia di chi hai davanti", dettaglio: "Osservare linguaggio del corpo, parole e comportamenti ricorrenti e individuare i segnali caratteristici delle tre tipologie." }
+      - { ora: "15:00 – 15:15", attivita: "Pausa" }
+      - { ora: "15:15 – 16:00", attivita: "Comunicare in modo efficace", dettaglio: "Adattare la comunicazione alla tipologia dell'interlocutore e superare giudizi, incomprensioni e pregiudizi." }
+      - { ora: "16:00 – 17:00", attivita: "Gestire i conflitti e creare coinvolgimento", dettaglio: "Strategie per trasformare le dinamiche conflittuali e creare sintonia, connessione e coinvolgimento, con esercitazioni pratiche ed esperienziali." }
+      - { ora: "17:00 – 17:30", attivita: "Integrare e mettere in pratica", dettaglio: "Come usare nella vita quotidiana ciò che hai appreso. Condivisione delle esperienze e conclusioni." }
 daConfermare:
   - Data
   - Orario
-  - Sede
   - Posti

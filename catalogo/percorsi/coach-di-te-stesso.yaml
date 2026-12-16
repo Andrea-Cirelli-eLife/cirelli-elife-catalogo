@@ -7,8 +7,11 @@ durata: annuale
 annoFormativo:
   nome: 2026/2027
   inizio: 2027-02-06
+# Modulo d'iscrizione «eLife_annuale_edizione_inaugurale» del Dott. Andrea Cirelli,
+# gruppo WhatsApp, 16 dicembre 2026: quota ordinaria 3.800 €, + IVA per chi non è socio.
 prezzo:
-  pieno: 3850
+  pieno: 3800
+  iva: esclusa
 # 4.820 € comprati corso per corso, meno il 20% di sconto sull'iscrizione
 # al percorso: foglio del dott. Cirelli del 10 settembre 2026.
 valorePieno: 4820
@@ -23,14 +26,14 @@ comprende:
     - tripnosi-tre-livelli
     - comunicazione-persuasiva
     - parlare-in-pubblico
+  # Cecilia, gruppo WhatsApp, 16 dicembre 2026: via il Master 2 dal percorso di un anno.
   master:
     - master-1
-    - master-2
 # Documento di Cecilia «10 ottobre: modifiche»: resta la prima frase, via «È dedicato
 # a chi vuole acquisire il metodo per sé…», poi i capoversi nuovi parola per parola.
 descrizione: |
-  Il percorso annuale comprende l'intero ciclo dei corsi della scuola e i primi due
-  Master eLife.
+  Il percorso annuale comprende l'intero ciclo dei corsi della scuola e il Master
+  eLife 1.
 
   Questo non è un percorso per collezionare tecniche, ma per acquisire un metodo con
   cui guidare consapevolmente la propria evoluzione.
@@ -48,5 +51,26 @@ descrizione: |
 
   Non imparare semplicemente cosa fare. Imparare a comprendere ciò che accade, perché
   accade e come intervenire per cambiarlo.
+# Modulo d'iscrizione del 16 dicembre 2026: edizione inaugurale, formule e scadenze.
+iscrizione:
+  edizione: Edizione inaugurale della Scuola eLife 2027
+  condizioni: Condizioni esclusive riservate ai partecipanti del primo gruppo in assoluto, in occasione dell'apertura della Scuola di Formazione eLife.
+  avvio: 2027-02-06
+  quotaOrdinaria: 3800
+  formule:
+    - id: unica-soluzione
+      nome: Unica soluzione
+      totale: 3230
+      nota: Con pagamento anticipato in un'unica soluzione
+    - id: tre-rate
+      nome: 3 rate
+      totale: 3420
+      acconto: 380
+      rate:
+        - { scadenza: 2027-02-28, importo: 1013.33 }
+        - { scadenza: 2027-06-30, importo: 1013.33 }
+        - { scadenza: 2027-10-30, importo: 1013.34 }
+  daConfermare:
+    - "Unica soluzione: entro quando si paga"
 daConfermare:
-  - "Piano rateale: quante rate e con quale anticipo"
+  - "Valore a listino (4.820 €): era calcolato con il Master 2, che dal 16 dicembre 2026 non è più nel percorso"

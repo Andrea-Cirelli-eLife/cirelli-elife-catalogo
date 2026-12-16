@@ -3,10 +3,38 @@ corso: parlare-in-pubblico
 # Calendario eLife 2026/2027 (PDF di Cecilia, ottobre 2026).
 dal: 2027-09-18
 al: 2027-09-19
-sede: brescia-tenuta-urbana
+# Calendario accademico del 16 dicembre 2026: 9:30-17:30, da confermare.
+orario:
+  inizio: "09:30"
+  fine: "17:30"
+# Cecilia, gruppo WhatsApp, 16 dicembre 2026 (calendario accademico): sede eLife, via
+# Solferino 55.
+sede: brescia-elife
 formato: presenza
 posti: 30
 stato: aperta
 note: Weekend formativo dell'anno 2026/2027.
-daConfermare:
-  - Sede
+# Programma per giornate: «00-Calendario-accademico-Programma-di-tutti-i-corsi.pdf»,
+# mandato da Cecilia nel gruppo WhatsApp il 16 dicembre 2026 («documento rifatto»).
+programma:
+  - giorno: 2027-09-18
+    voci:
+      - { ora: "9:30 – 10:00", attivita: "Accoglienza e introduzione", dettaglio: "Presentazione del percorso e degli obiettivi." }
+      - { ora: "10:00 – 11:15", attivita: "La tecnica della Tripnosi per la performance", dettaglio: "Come ottenere il massimo da se stessi quando si parla in pubblico." }
+      - { ora: "11:15 – 11:30", attivita: "Pausa" }
+      - { ora: "11:30 – 13:00", attivita: "Le prescrizioni strategiche", dettaglio: "I più semplici e potenti stratagemmi mentali per gestire la mente razionale quando ci inganna e ci intralcia." }
+      - { ora: "13:00 – 14:00", attivita: "Pausa pranzo" }
+      - { ora: "14:00 – 15:30", attivita: "Comunicazione emozionale attiva", dettaglio: "Tecnica di comunicazione non verbale induttiva che usa segno e gesto (cinesica e digitale), prossemica (gestione degli spazi comunicativi) e paralinguistica (tratti sopra e sotto segmentali della voce)." }
+      - { ora: "15:30 – 15:45", attivita: "Pausa" }
+      - { ora: "15:45 – 17:30", attivita: "Esercitazioni su voce e presenza", dettaglio: "Gestire tono, pause e volume della voce; mantenere vivi interesse e attenzione dell'uditorio." }
+  - giorno: 2027-09-19
+    voci:
+      - { ora: "9:30 – 11:00", attivita: "Comunicazione simbolica", dettaglio: "Codici simbolici Asta (paterno), Triangolo (materno), Cerchio (egocentrico) nella comunicazione verbale e non verbale e nei comportamenti da adottare nei confronti del gruppo." }
+      - { ora: "11:00 – 11:15", attivita: "Pausa" }
+      - { ora: "11:15 – 13:00", attivita: "Coinvolgere il gruppo", dettaglio: "Relazione emozionale con il pubblico e capacità di suscitare gli stati d'animo voluti." }
+      - { ora: "13:00 – 14:00", attivita: "Pausa pranzo" }
+      - { ora: "14:00 – 15:30", attivita: "Obiezioni e imprevisti", dettaglio: "Come gestire le obiezioni e gli imprevisti da parte del pubblico." }
+      - { ora: "15:30 – 15:45", attivita: "Pausa" }
+      - { ora: "15:45 – 17:00", attivita: "Prove di intervento davanti al gruppo", dettaglio: "Esercitazioni pratiche guidate." }
+      - { ora: "17:00 – 17:30", attivita: "Sintesi e chiusura", dettaglio: "Riepilogo del percorso, domande e saluti." }
+daConfermare: []

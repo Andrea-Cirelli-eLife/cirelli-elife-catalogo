@@ -5,7 +5,9 @@ corso: workshop-intro
 # calendario accademico dice «da definire».
 dal: 2027-10-10
 al: 2027-10-10
-sede: brescia
+# Cecilia, gruppo WhatsApp, 16 dicembre 2026 (calendario accademico): sede eLife, via
+# Solferino 55.
+sede: brescia-elife
 formato: presenza
 posti: 30
 stato: bozza
@@ -13,5 +15,4 @@ note: Workshop d'ingresso all'anno 2027/2028.
 daConfermare:
   - Data
   - Orario
-  - Sede
   - Posti

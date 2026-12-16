@@ -4,7 +4,9 @@ id: brescia-elife
 # Cecilia, documento «modifiche 14 ottobre»: «APS» dopo eLife.
 # Dario, 16 novembre 2026: il nome è la ragione sociale, come nei blocchi legali di
 # elifelab.it. Via Solferino 55 è anche la sede legale dal 9 novembre.
-nome: Entanglement Life APS
+# Cecilia, gruppo WhatsApp, 16 dicembre 2026: in «Informazioni pratiche» il luogo di ogni
+# corso è «sede eLife, via Solferino 55 Brescia».
+nome: sede eLife
 indirizzo: via Solferino 55
 cap: "25121"
 citta: Brescia
