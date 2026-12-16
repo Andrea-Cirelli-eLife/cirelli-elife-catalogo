@@ -7,8 +7,11 @@ durata: biennale
 annoFormativo:
   nome: 2026/2027
   inizio: 2027-02-06
+# Modulo d'iscrizione «eLife_biennale_aggiornato» del Dott. Andrea Cirelli, gruppo
+# WhatsApp, 16 dicembre 2026: quota ordinaria 6.700 €, + IVA per chi non è socio.
 prezzo:
   pieno: 6700
+  iva: esclusa
 # 9.640 € comprati corso per corso (due annualità), meno il 30% di sconto
 # sull'iscrizione ai due anni: foglio del 10 settembre 2026.
 valorePieno: 9640
@@ -42,7 +45,7 @@ descrizione: |
 
   L'eLife Coach è un professionista del coaching formato all'interno della scuola eLife
   secondo il modello della **Tripnosi**, un approccio integrato che lavora sui diversi
-  livelli attraverso i quali la persona percepisce sé stessa, gli altri e la propria
+  livelli attraverso i quali la persona percepisce se stessa, gli altri e la propria
   realtà.
 
   Il suo compito non è fornire soluzioni preconfezionate, ma creare le condizioni
@@ -53,5 +56,55 @@ descrizione: |
   L'eLife Coach può operare con singole persone, gruppi e organizzazioni, applicando le
   competenze acquisite nell'ambito personale, relazionale, professionale e aziendale.
 
-daConfermare:
-  - Piano rateale su due anni
+# Modulo d'iscrizione del 16 dicembre 2026: edizione inaugurale 2027-2028, formule e scadenze.
+iscrizione:
+  edizione: Edizione inaugurale della Scuola eLife 2027–2028
+  condizioni: Condizioni esclusive riservate ai partecipanti del primo gruppo in assoluto, in occasione dell'apertura della Scuola di Formazione eLife.
+  avvio: 2027-02-06
+  quotaOrdinaria: 6700
+  formule:
+    - id: unica-soluzione
+      nome: Unica soluzione
+      totale: 5700
+      nota: Con pagamento anticipato in un'unica soluzione, equivalenti a 2.850 € all'anno
+    - id: tre-rate
+      nome: 3 rate
+      totale: 6030
+      acconto: 670
+      rate:
+        - { scadenza: 2027-02-28, importo: 1786.67 }
+        - { scadenza: 2027-06-30, importo: 1786.67 }
+        - { scadenza: 2027-10-30, importo: 1786.66 }
+    - id: otto-rate
+      nome: 8 rate
+      totale: 6700
+      acconto: 670
+      rate:
+        - { scadenza: 2027-02-28, importo: 753.75 }
+        - { scadenza: 2027-06-30, importo: 753.75 }
+        - { scadenza: 2027-10-30, importo: 753.75 }
+        - { scadenza: 2028-01-30, importo: 753.75 }
+        - { scadenza: 2028-03-30, importo: 753.75 }
+        - { scadenza: 2028-06-30, importo: 753.75 }
+        - { scadenza: 2028-09-30, importo: 753.75 }
+        - { scadenza: 2028-12-30, importo: 753.75 }
+    - id: dodici-rate
+      nome: 12 rate
+      totale: 6700
+      acconto: 670
+      rate:
+        - { scadenza: 2027-02-28, importo: 502.5 }
+        - { scadenza: 2027-04-30, importo: 502.5 }
+        - { scadenza: 2027-06-30, importo: 502.5 }
+        - { scadenza: 2027-08-31, importo: 502.5 }
+        - { scadenza: 2027-10-30, importo: 502.5 }
+        - { scadenza: 2027-12-30, importo: 502.5 }
+        - { scadenza: 2028-02-29, importo: 502.5 }
+        - { scadenza: 2028-04-30, importo: 502.5 }
+        - { scadenza: 2028-06-30, importo: 502.5 }
+        - { scadenza: 2028-08-31, importo: 502.5 }
+        - { scadenza: 2028-10-30, importo: 502.5 }
+        - { scadenza: 2028-12-30, importo: 502.5 }
+  daConfermare:
+    - "Unica soluzione: entro quando si paga"
+daConfermare: []

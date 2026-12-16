@@ -9,10 +9,34 @@ orario:
   fine: "17:30"
 # Scheda eventi di Cecilia, 13 novembre 2026: sede «Brescia», senza indirizzo. Al posto
 # di Tenuta Urbana, che era un'ipotesi (Dario, 16 novembre 2026).
-sede: brescia
+# Cecilia, gruppo WhatsApp, 16 dicembre 2026 (calendario accademico): sede eLife, via
+# Solferino 55.
+sede: brescia-elife
 formato: presenza
 posti: 30
 stato: aperta
 note: Weekend formativo dell'anno 2026/2027.
-daConfermare:
-  - Sede
+# Programma per giornate: «00-Calendario-accademico-Programma-di-tutti-i-corsi.pdf»,
+# mandato da Cecilia nel gruppo WhatsApp il 16 dicembre 2026 («documento rifatto»).
+programma:
+  - giorno: 2027-03-06
+    voci:
+      - { ora: "9:30 – 10:00", attivita: "Accoglienza e introduzione", dettaglio: "«Conosci te stesso» e l'approccio analogico: obiettivi e struttura del corso." }
+      - { ora: "10:00 – 11:15", attivita: "La lettura dei segnali non verbali", dettaglio: "Come osservare e interpretare i segnali che rivelano la personalità di chi abbiamo davanti." }
+      - { ora: "11:15 – 11:30", attivita: "Pausa" }
+      - { ora: "11:30 – 13:00", attivita: "Le tre forme caratteriali: asta, triangolo, cerchio", dettaglio: "Asta (conflittuale padre), triangolo (conflittuale madre), cerchio (conflittuale ego): come ciascuna comunica, reagisce ed entra in relazione." }
+      - { ora: "13:00 – 14:00", attivita: "Pausa pranzo" }
+      - { ora: "14:00 – 15:30", attivita: "L'analisi dei gesti e dei comportamenti", dettaglio: "I gesti e gli atteggiamenti che rivelano la tipologia." }
+      - { ora: "15:30 – 15:45", attivita: "Pausa" }
+      - { ora: "15:45 – 17:30", attivita: "L'ascolto di specifiche parole ed espressioni linguistiche", dettaglio: "Le parole e le espressioni ricorrenti che caratterizzano ciascuna tipologia." }
+  - giorno: 2027-03-07
+    voci:
+      - { ora: "9:30 – 11:00", attivita: "I quattro canali della comunicazione analogica non verbale", dettaglio: "Uso strategico di prossemica (gestione dello spazio), cinesica (gesti e segni), digitale (contatto e toccamenti), paralinguistica (voce, tono e suoni)." }
+      - { ora: "11:00 – 11:15", attivita: "Pausa" }
+      - { ora: "11:15 – 13:00", attivita: "Tecniche di osservazione", dettaglio: "Esercitazioni per allenare il riconoscimento rapido delle tipologie." }
+      - { ora: "13:00 – 14:00", attivita: "Pausa pranzo" }
+      - { ora: "14:00 – 15:30", attivita: "Esercitazioni e simulazioni", dettaglio: "Si mettono in pratica lettura e adattamento dello stile comunicativo in situazioni simulate." }
+      - { ora: "15:30 – 15:45", attivita: "Pausa" }
+      - { ora: "15:45 – 17:00", attivita: "Esercitazioni conclusive", dettaglio: "Applicazione guidata di quanto appreso alla vita privata e professionale." }
+      - { ora: "17:00 – 17:30", attivita: "Sintesi e chiusura", dettaglio: "Riepilogo del percorso, domande e saluti." }
+daConfermare: []

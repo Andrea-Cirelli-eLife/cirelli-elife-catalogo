@@ -103,6 +103,8 @@ export const Corso = z.object({
 export const VoceProgramma = z.object({
   ora: z.string().min(1),
   attivita: z.string().min(1),
+  /** Una riga di spiegazione sotto l'attività (calendario accademico del 16 dicembre 2026). */
+  dettaglio: z.string().min(1).optional(),
   /** Un dubbio sulla voce, mostrato in pagina accanto a lei. */
   daConfermare: z.string().optional(),
 });
@@ -162,6 +164,49 @@ export const Edizione = z
     message: "l'early bird deve scadere prima dell'inizio dell'edizione",
   });
 
+/**
+ * Una formula di pagamento dell'iscrizione a un percorso (moduli d'iscrizione del
+ * Dott. Andrea Cirelli, 16 dicembre 2026): il totale, l'acconto dovuto all'iscrizione
+ * e le rate con la loro scadenza. Senza rate e senza acconto è l'unica soluzione.
+ * Gli importi sono quelli dei moduli, senza IVA: i soci non la pagano, i non soci sì.
+ */
+export const FormulaPagamento = z
+  .object({
+    id: Slug,
+    nome: z.string().min(1),
+    totale: z.number().positive(),
+    /** Dovuto all'iscrizione e compreso nel totale. */
+    acconto: z.number().nonnegative().default(0),
+    rate: z.array(z.object({ scadenza: DataISO, importo: z.number().positive() })).default([]),
+    /** Una riga accanto alla formula: «Con pagamento anticipato in un'unica soluzione». */
+    nota: z.string().optional(),
+  })
+  .refine((f) => Math.abs(f.acconto + f.rate.reduce((t, r) => t + r.importo, 0) - f.totale) < 0.011 || (f.rate.length === 0 && f.acconto === 0), {
+    message: "acconto e rate devono sommare al totale",
+  });
+
+/**
+ * L'iscrizione aperta a un percorso: l'edizione, la quota ordinaria e le formule di
+ * pagamento. È ciò che il modulo d'iscrizione online di elifelab.it mette in vendita.
+ */
+export const IscrizionePercorso = z.object({
+  /** «Edizione inaugurale 2027». */
+  edizione: z.string().min(1),
+  /** Le condizioni dell'edizione, in una frase. */
+  condizioni: z.string().optional(),
+  avvio: DataISO,
+  /** La quota senza agevolazioni, da cui si calcolano il risparmio e l'acconto. */
+  quotaOrdinaria: z.number().int().positive(),
+  /** Gli importi sono senza IVA: chi non è socio la aggiunge (moduli del 16 dicembre 2026). */
+  iva: z.literal("esclusa").default("esclusa"),
+  formule: z.array(FormulaPagamento).min(1),
+  /** Le agevolazioni dell'edizione non si sommano allo sconto soci. */
+  cumulabileConSconti: z.boolean().default(false),
+  /** Fino a quando ci si iscrive online. Senza, fino all'avvio. */
+  chiudeIl: DataISO.optional(),
+  daConfermare: z.array(z.string()).default([]),
+});
+
 /** I pacchetti annuale, biennale e top di gamma. */
 export const Percorso = z.object({
   id: Slug,
@@ -204,6 +249,8 @@ export const Percorso = z.object({
     })
     .optional(),
   descrizione: z.string().optional(),
+  /** L'iscrizione online, quando è aperta (dal 16 dicembre 2026). */
+  iscrizione: IscrizionePercorso.optional(),
   daConfermare: z.array(z.string()).default([]),
 }).refine((p) => p.valorePieno === undefined || p.valorePieno > p.prezzo.pieno, {
   message: "il valore a listino deve essere superiore al prezzo del percorso",
@@ -249,3 +296,5 @@ export type Formato = z.infer<typeof Formato>;
 export type StatoEdizione = z.infer<typeof StatoEdizione>;
 export type GiornataProgramma = z.infer<typeof GiornataProgramma>;
 export type Porta = z.infer<typeof Porta>;
+export type FormulaPagamento = z.infer<typeof FormulaPagamento>;
+export type IscrizionePercorso = z.infer<typeof IscrizionePercorso>;
