@@ -10,5 +10,8 @@ posti: 30
 stato: aperta
 prezzoSoci: 1170
 note: Master di quattro giorni.
-daConfermare:
-  - Orario
+# Cecilia nel gruppo WhatsApp, 17 dicembre 2026 alle 10:42: «dalle 10 alle 13 - 14.30 alle 18
+# (primo giorno); 9.30-13 - 14.30 alle 18 (secondo e terzo giorno); 9.30-13 - 14.30-17.30
+# ultimo giorno», e «Confermata» al posto di «Da definire: orario».
+orarioNota: "primo giorno 10–13 e 14:30–18; secondo e terzo giorno 9:30–13 e 14:30–18; ultimo giorno 9:30–13 e 14:30–17:30"
+daConfermare: []

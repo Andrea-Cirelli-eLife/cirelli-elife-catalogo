@@ -67,9 +67,9 @@ export function prezzoCorrente(
   return { importo: pieno, tariffa: "pieno", risparmio: 0 };
 }
 
-/** «dalle 20:00 alle 21:30», se l'edizione ha un orario. */
+/** «dalle 20:00 alle 21:30», se l'edizione ha un orario; altrimenti l'orario a parole. */
 export function formattaOrario(edizione: Edizione): string | undefined {
-  return edizione.orario ? `dalle ${edizione.orario.inizio} alle ${edizione.orario.fine}` : undefined;
+  return edizione.orario ? `dalle ${edizione.orario.inizio} alle ${edizione.orario.fine}` : edizione.orarioNota;
 }
 
 /** Un'edizione è acquistabile se è aperta e non è già cominciata. Vale anche per
