@@ -61,7 +61,9 @@ iscrizione:
     - id: unica-soluzione
       nome: Unica soluzione
       totale: 3230
-      nota: Con pagamento anticipato in un'unica soluzione
+      # Cecilia nel gruppo WhatsApp, 17 dicembre 2026 alle 9:19: «si paga l'unica soluzione
+      # entro 31 gennaio»; nella stessa risposta «va bene 3.800».
+      nota: Con pagamento anticipato in un'unica soluzione, entro il 31 gennaio 2027
     - id: tre-rate
       nome: 3 rate
       totale: 3420
@@ -70,7 +72,5 @@ iscrizione:
         - { scadenza: 2027-02-28, importo: 1013.33 }
         - { scadenza: 2027-06-30, importo: 1013.33 }
         - { scadenza: 2027-10-30, importo: 1013.34 }
-  daConfermare:
-    - "Unica soluzione: entro quando si paga"
 daConfermare:
   - "Valore a listino (4.820 €): era calcolato con il Master 2, che dal 16 dicembre 2026 non è più nel percorso"
