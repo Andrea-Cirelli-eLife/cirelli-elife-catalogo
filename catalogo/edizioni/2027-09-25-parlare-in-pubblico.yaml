@@ -5,7 +5,8 @@ corso: parlare-in-pubblico
 # Calendario eLife 2026/2027 (PDF di Cecilia, ottobre 2026).
 dal: 2027-09-25
 al: 2027-09-26
-# Calendario accademico del 16 dicembre 2026: 9:30-17:30, da confermare.
+# Calendario accademico del 16 dicembre 2026: 9:30-17:30. Cecilia nel gruppo WhatsApp, 17
+# dicembre 2026 alle 10:42: «Confermata» al posto di «Da definire: orario».
 orario:
   inizio: "09:30"
   fine: "17:30"
@@ -41,5 +42,4 @@ programma:
       - { ora: "15:30 – 15:45", attivita: "Pausa" }
       - { ora: "15:45 – 17:00", attivita: "Prove di intervento davanti al gruppo", dettaglio: "Esercitazioni pratiche guidate." }
       - { ora: "17:00 – 17:30", attivita: "Sintesi e chiusura", dettaglio: "Riepilogo del percorso, domande e saluti." }
-daConfermare:
-  - Orario
+daConfermare: []
