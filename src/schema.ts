@@ -144,6 +144,9 @@ export const Edizione = z
     /** Orario d'inizio e di fine, quando è fissato. Senza, le pagine non lo mostrano
         (o usano il testo della landing). */
     orario: z.object({ inizio: Ora, fine: Ora }).optional(),
+    /** L'orario a parole, quando cambia da un giorno all'altro (i corsi di più giorni):
+        «primo giorno 10–13 e 14:30–18; …». Le pagine lo mostrano se manca `orario`. */
+    orarioNota: z.string().min(1).optional(),
     /** Obbligatoria, tranne per le edizioni online. */
     sede: Slug.optional(),
     formato: Formato,
