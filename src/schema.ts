@@ -202,6 +202,9 @@ export const FormulaPagamento = z
     rate: z.array(z.object({ scadenza: DataISO, importo: z.number().positive() })).default([]),
     /** Una riga accanto alla formula: «Con pagamento anticipato in un'unica soluzione». */
     nota: z.string().optional(),
+    /** L'ultimo giorno in cui la formula si può scegliere: dopo, il modulo non la offre
+        più (l'unica soluzione entro il 31 gennaio 2027: Cecilia, 17 dicembre 2026). */
+    fino: DataISO.optional(),
   })
   .refine((f) => Math.abs(f.acconto + f.rate.reduce((t, r) => t + r.importo, 0) - f.totale) < 0.011 || (f.rate.length === 0 && f.acconto === 0), {
     message: "acconto e rate devono sommare al totale",

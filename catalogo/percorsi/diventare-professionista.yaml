@@ -69,6 +69,8 @@ iscrizione:
       # Cecilia nel gruppo WhatsApp, 17 dicembre 2026 alle 9:19: «si paga l'unica soluzione
       # entro 31 gennaio».
       nota: Con pagamento anticipato in un'unica soluzione entro il 31 gennaio 2027, equivalenti a 2.850 € all'anno
+      # Dal 1° febbraio il modulo offre solo le rate (Dario, 18 dicembre 2026).
+      fino: 2027-01-31
     - id: tre-rate
       nome: 3 rate
       totale: 6030
