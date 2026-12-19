@@ -167,6 +167,9 @@ export const Edizione = z
         dell'evento. Senza, le card portano al calendario. */
     urlIscrizione: z.string().url().optional(),
     note: z.string().optional(),
+    /** Una riga sotto il prezzo dell'edizione, nelle pagine che lo mostrano: per esempio
+        una promozione rispetto alla quota ordinaria del corso. */
+    notaPrezzo: z.string().min(1).optional(),
     /** Il programma giorno per giorno, quando lo staff l'ha dato. */
     programma: z.array(GiornataProgramma).optional(),
     daConfermare: z.array(z.string()).default([]),

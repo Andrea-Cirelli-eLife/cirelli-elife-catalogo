@@ -16,8 +16,16 @@ sede: brescia-elife
 formato: presenza
 posti: 30
 stato: aperta
-# Quota soci dal documento «Modifiche di Natale» di Cecilia, gruppo WhatsApp, 16 dicembre 2026 alle 15:28.
-prezzoSoci: 375
+# Prezzo di lancio: Dott. Andrea Cirelli, gruppo WhatsApp, 19 dicembre 2026 alle 12:02:
+# «costo ordinario 480 € (375 per chi è socio) proposto in promozione al 50% a 240 €
+# (187 per chi è socio) essendo il primo in assoluto della scuola eLife». La quota
+# ordinaria resta nel corso (480 €) e nella seconda edizione di ottobre.
+prezzo:
+  pieno: 240
+prezzoSoci: 187
+notaPrezzo: >-
+  Prezzo di lancio della prima edizione: il 50% della quota ordinaria di 480 € (375 €
+  per chi è socio).
 note: Primo weekend dell'anno formativo 2026/2027.
 # Programma per giornate: «00-Calendario-accademico-Programma-di-tutti-i-corsi.pdf»,
 # mandato da Cecilia nel gruppo WhatsApp il 16 dicembre 2026 («documento rifatto»).
