@@ -1,0 +1,15 @@
+id: obiettivi-2027
+# Testo del Dott. Andrea Cirelli nel gruppo WhatsApp, 23 dicembre 2026: «Obiettivi 2027 –
+# Ragione e inconscio: insieme per realizzare i tuoi desideri», quattro workshop online
+# gratuiti. Fuori dal listino come gli open day; ha la sua pagina su elifelab.it
+# (src/lib/eventi/landing.ts).
+titolo: Obiettivi 2027
+sottotitolo: "Ragione e inconscio: insieme per realizzare i tuoi desideri"
+famiglia: open-day
+etichetta: Workshop gratuito
+ordine: 91
+durataGiorni: 4
+durataNota: Quattro incontri online di un'ora
+gratuito: true
+docenti:
+  - andrea-cirelli

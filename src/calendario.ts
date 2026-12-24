@@ -21,6 +21,12 @@ export const tipoDi: Record<Corso["famiglia"], string> = {
   "open-day": "Open day",
 };
 
+/** Il tipo di un corso in pagina: la sua etichetta, se ne ha una, o quella della famiglia. */
+export const tipoCorso = (c: Corso): string => c.etichetta ?? tipoDi[c.famiglia];
+
+/** Un open day della Scuola: non gli altri incontri gratuiti, che hanno un'etichetta propria. */
+export const eOpenDay = (c: Corso): boolean => c.famiglia === "open-day" && !c.etichetta;
+
 /* Solo le voci secche («Orario», «Sede»): una voce con un dettaglio («Orario del pranzo
    di lunedì 7: …») è una nota per il team e in pagina non va (18 novembre 2026). */
 const PUBBLICI = /^(data|date|orario|sede|programma)$/i;
@@ -54,7 +60,7 @@ export const edizioniFra = (catalogo: Catalogo, dal: string, al: string): Edizio
 
 /** Gli open day della Scuola a cui ci si può ancora iscrivere, in ordine di data. */
 export const openDayAperti = (catalogo: Catalogo, oggi: string = oggiISO()): Edizione[] =>
-  catalogo.edizioni.filter((e) => acquistabile(e, oggi) && corsoDiEdizione(catalogo, e).famiglia === "open-day");
+  catalogo.edizioni.filter((e) => acquistabile(e, oggi) && eOpenDay(corsoDiEdizione(catalogo, e)));
 
 /** L'anno formativo della Scuola, dal primo percorso che lo dichiara. */
 export function annoScuola(catalogo: Catalogo): { nome: string; inizio: string } | undefined {
