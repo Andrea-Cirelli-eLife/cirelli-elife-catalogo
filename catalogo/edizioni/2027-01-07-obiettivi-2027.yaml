@@ -1,0 +1,33 @@
+id: 2027-01-07-obiettivi-2027
+corso: obiettivi-2027
+# Dott. Andrea Cirelli, gruppo WhatsApp, 23 dicembre 2026: quattro giovedì, 7, 14, 21 e
+# 28 gennaio 2027, dalle 20:30 alle 21:30, online e gratuiti. Un'edizione sola per i
+# quattro incontri: ci si iscrive una volta (proposta VEDA, 24 dicembre 2026). Le date
+# dei singoli incontri stanno nel programma.
+dal: 2027-01-07
+al: 2027-01-28
+orario:
+  inizio: "20:30"
+  fine: "21:30"
+formato: online
+# Capienza della piattaforma: la pagina non la mostra.
+posti: 100
+stato: aperta
+urlIscrizione: https://www.elifelab.it/eventi/obiettivi-2027
+programma:
+  - giorno: 2027-01-07
+    voci:
+      - { ora: "20:30 – 21:30", attivita: "Scoprire ciò che desideri realmente e trasformare i tuoi desideri in obiettivi concreti." }
+  - giorno: 2027-01-14
+    voci:
+      - { ora: "20:30 – 21:30", attivita: "Riconoscere e superare gli autosabotaggi che impediscono di essere costanti ed efficaci nel perseguire e raggiungere i propri obiettivi." }
+  - giorno: 2027-01-21
+    voci:
+      - { ora: "20:30 – 21:30", attivita: "Dalla centratura emotiva alla realizzazione: pianificare e raggiungere i propri obiettivi attraverso l'allineamento tra ragione e inconscio." }
+  - giorno: 2027-01-28
+    voci:
+      - { ora: "20:30 – 21:30", attivita: "Verifica dei primi passi compiuti e apprendimento di due tecniche, una strategica e una analogico-emozionale, per mantenere la rotta verso gli obiettivi prefissati." }
+daConfermare:
+  - "Chi conduce: il testo non lo dice, si presume il Dott. Andrea Cirelli"
+  - "Piattaforma: account e link dei quattro incontri"
+  - "Iscrizione unica ai quattro incontri"

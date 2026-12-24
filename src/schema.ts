@@ -72,6 +72,10 @@ export const Corso = z.object({
   titolo: z.string().min(1),
   sottotitolo: z.string().optional(),
   famiglia: Famiglia,
+  /** Il tipo da mostrare al posto di quello della famiglia: gli incontri gratuiti che non
+      sono open day della Scuola («Workshop gratuito», 24 dicembre 2026) stanno nella
+      famiglia `open-day` perché fuori dal listino, ma non si chiamano così. */
+  etichetta: z.string().min(1).optional(),
   ordine: z.number().int().nonnegative(),
   durataGiorni: z.number().positive(),
   /** Sfumature che il solo numero di giorni non regge: "2+2 giorni oppure 4 residenziali". */
